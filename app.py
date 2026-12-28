@@ -50,7 +50,7 @@ def obtener_conexion():
 def inicio():
     return jsonify({
         "mensaje": "Bienvenido a la API Gestion de Inventario",
-        "estado": "Fucionando correctamente"
+        "estado": "Funcionando correctamente"
     })
 
 
